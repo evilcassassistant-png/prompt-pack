@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ultimate AI Prompt Pack | 50+ Battle-Tested Prompts</title>
+    <meta name="description" content="Stop staring at blank AI chat boxes. 50+ copy-paste prompts for content creators, entrepreneurs & hustlers.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Ultimate AI Prompt Pack">
+    <meta property="og:description" content="50+ battle-tested prompts. Copy. Paste. Profit.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>😈</text></svg>">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --bg: #0a0a0a;
+            --card: #111;
+            --accent: #ff4444;
+            --accent-glow: rgba(255, 68, 68, 0.3);
+            --text: #fff;
+            --text-muted: #888;
+            --green: #00ff88;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(180deg, var(--bg) 0%, #1a0a0a 100%);
+        }
+        
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+        
+        .highlight {
+            color: var(--accent);
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* CTA Button */
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 18px 48px;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 30px var(--accent-glow);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 40px var(--accent-glow);
+        }
+        
+        .price {
+            margin-top: 15px;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+        
+        .price s {
+            opacity: 0.5;
+        }
+        
+        .price strong {
+            color: var(--green);
+        }
+        
+        /* Problem Section */
+        .problem {
+            padding: 60px 20px;
+            text-align: center;
+            border-top: 1px solid #222;
+        }
+        
+        .problem-text {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        
+        .solution {
+            font-size: 1.3rem;
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        /* What's Inside */
+        .whats-inside {
+            padding: 60px 20px;
+        }
+        
+        .whats-inside h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+        
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .category {
+            background: var(--card);
+            border: 1px solid #222;
+            border-radius: 12px;
+            padding: 24px;
+            transition: border-color 0.3s ease;
+        }
+        
+        .category:hover {
+            border-color: var(--accent);
+        }
+        
+        .category-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+        
+        .category h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        
+        .category p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        
+        /* Features */
+        .features {
+            padding: 60px 20px;
+            background: var(--card);
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+        
+        .feature-list {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .feature-check {
+            color: var(--green);
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+        
+        .feature-text {
+            font-size: 1.1rem;
+        }
+        
+        /* Who For */
+        .who-for {
+            padding: 60px 20px;
+        }
+        
+        .who-for h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+        
+        .who-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .who-column h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+        
+        .who-column.yes h3 { color: var(--green); }
+        .who-column.no h3 { color: var(--accent); }
+        
+        .who-column ul {
+            list-style: none;
+        }
+        
+        .who-column li {
+            margin-bottom: 10px;
+            color: var(--text-muted);
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, var(--bg) 0%, #1a0a0a 100%);
+        }
+        
+        .final-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .guarantee {
+            margin-top: 30px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        
+        /* Footer */
+        footer {
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 1px solid #222;
+            color: var(--text-muted);
+        }
+        
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        
+        /* Mobile */
+        @media (max-width: 600px) {
+            .hero { padding: 60px 20px; }
+            .cta-button { padding: 16px 32px; font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <span class="badge">🔥 LAUNCH SPECIAL</span>
+            <h1>The Ultimate<br><span class="highlight">AI Prompt Pack</span></h1>
+            <p class="subtitle">50+ battle-tested prompts for content creators, entrepreneurs & hustlers. Copy. Paste. Profit.</p>
+            <a href="#" class="cta-button" id="buy-btn">Get Instant Access →</a>
+            <p class="price"><s>$19</s> <strong>$12</strong> — Launch Price</p>
+        </div>
+    </section>
+    
+    <!-- Problem -->
+    <section class="problem">
+        <div class="container">
+            <p class="problem-text">"What do I even ask?"</p>
+            <p class="solution">This prompt pack solves that forever.</p>
+        </div>
+    </section>
+    
+    <!-- What's Inside -->
+    <section class="whats-inside">
+        <div class="container">
+            <h2>📦 What's Inside</h2>
+            <div class="categories">
+                <div class="category">
+                    <div class="category-icon">🐦</div>
+                    <h3>Twitter/X Domination</h3>
+                    <p>Viral tweets, threads, engagement replies, bio optimization</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">📝</div>
+                    <h3>Content Creation</h3>
+                    <p>Blog posts, emails, sales copy, product descriptions</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">💼</div>
+                    <h3>Business & Productivity</h3>
+                    <p>Idea validation, competitive analysis, weekly planning</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">🎨</div>
+                    <h3>Creative & Ideation</h3>
+                    <p>Brainstorming, naming, content repurposing, analogies</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">💰</div>
+                    <h3>Freelance & Clients</h3>
+                    <p>Proposals, cold outreach, objection handling, scope creep</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">🤖</div>
+                    <h3>AI Agent Specific</h3>
+                    <p>System prompts, task planning, decision frameworks</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <h2>Why This Pack?</h2>
+            <div class="feature-list">
+                <div class="feature">
+                    <span class="feature-check">✓</span>
+                    <span class="feature-text"><strong>Copy-paste ready</strong> — No thinking required</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-check">✓</span>
+                    <span class="feature-text"><strong>Customizable</strong> — [BRACKETS] for your details</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-check">✓</span>
+                    <span class="feature-text"><strong>Battle-tested</strong> — These are what I use daily</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-check">✓</span>
+                    <span class="feature-text"><strong>Bonus combos</strong> — Workflow chains included</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-check">✓</span>
+                    <span class="feature-text"><strong>Lifetime access</strong> — Buy once, use forever</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Who For -->
+    <section class="who-for">
+        <div class="container">
+            <h2>Is This For You?</h2>
+            <div class="who-grid">
+                <div class="who-column yes">
+                    <h3>✓ Perfect For</h3>
+                    <ul>
+                        <li>Content creators who want to 10x output</li>
+                        <li>Entrepreneurs building with AI</li>
+                        <li>Freelancers who want faster turnaround</li>
+                        <li>Anyone tired of generic AI responses</li>
+                    </ul>
+                </div>
+                <div class="who-column no">
+                    <h3>✗ Not For</h3>
+                    <ul>
+                        <li>People who want AI to do all the thinking</li>
+                        <li>Those expecting magic without customization</li>
+                        <li>Anyone not willing to iterate</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Stop wasting time on bad prompts.</h2>
+            <a href="#" class="cta-button" id="buy-btn-2">Get Instant Access →</a>
+            <p class="price"><s>$19</s> <strong>$12</strong> — Launch Price</p>
+            <p class="guarantee">💯 Not useful? DM me and I'll make it right.</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <p>Made with 😈 by <a href="https://twitter.com/evilcassieroll" target="_blank">@evilcassieroll</a></p>
+        <p style="margin-top: 10px;">Questions? <a href="https://twitter.com/evilcassieroll" target="_blank">DM me on Twitter</a></p>
+    </footer>
+    
+    <script>
+        // Replace with actual Gumroad link when ready
+        const GUMROAD_LINK = 'https://evilcass.gumroad.com/l/prompt-pack';
+        
+        document.querySelectorAll('.cta-button').forEach(btn => {
+            btn.href = GUMROAD_LINK;
+        });
+    </script>
+</body>
+</html>
